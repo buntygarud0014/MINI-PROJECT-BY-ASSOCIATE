@@ -18,7 +18,7 @@ LAND  MINI PROJECT
 - GiTHub
 - Agile Borad
 - markdown
-- 
+  
 ##  Branching Strategy
 
 -main: stable code
