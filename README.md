@@ -22,6 +22,7 @@ LAND  MINI PROJECT
 ##  Branching Strategy
 
 -main: stable code
+
 -features branchrs :individual features
 
  
