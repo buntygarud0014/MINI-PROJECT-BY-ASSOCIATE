@@ -1,7 +1,7 @@
 # MINI-PROJECT-BY-ASSOCIATE
 LAND  MINI PROJECT
 
-##Project Description
+## Project Description
 
   This project is developed as a part of Agile practical assignment to understand team collaboration ans version control.
 
